@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "humanizer",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/blader/humanizer",
+    "path": ".",
+    "refType": "branch",
+    "ref": "main",
+    "version": "5.0.2",
+    "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "MIT",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "writing",
+    "editing"
+  ]
+}
