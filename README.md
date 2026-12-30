@@ -1,21 +1,36 @@
 # AgentSkills.Registry
 
-This repository stores public [Agent Skills](https://agentskills.io/specification)
-and their Git history. Browse [Humanizer](skills/humanizer/) and its
-[original license](skills/humanizer/LICENSE).
+**[Open the skill catalog ↗](https://agent-skills-registry.vesialou-doc.workers.dev/)**
 
-Each `skills/<skill-id>/` directory contains the instructions in `SKILL.md`,
-a `metadata.json` record and any supporting files. The record identifies the
-local version and, for imports, the source repository, path, ref, version and
-exact commit. See the [metadata guide](docs/metadata.md) and
-[JSON Schema](schemas/metadata.schema.json).
+Browse reusable instructions for AI agents, copy a skill into your workflow,
+or check whether its original author has updated it.
 
-## Maintenance and planned catalog
+## Try it with Humanizer
 
-All imports, edits and updates go through ChatGPT with GitHub Connector.
-Git preserves earlier versions of each skill in the same directory.
+Find **Humanizer** in the [catalog](https://agent-skills-registry.vesialou-doc.workers.dev/) and click the copy icon.
+Paste the instructions into your AI chat, then add a request like this one.
 
-The planned Cloudflare catalog will be read-only. Its four controls will be
-**Copy Skill**, **Open Source**, **Update Available** and **Copy Update Prompt**.
-The update indicator will compare the saved `SKILL.md` with the original at
-the recorded upstream ref. Copying a prompt will leave the repository unchanged.
+> Rewrite this release note in plain English. Keep the numbers and the deadline.
+>
+> We are thrilled to announce that our enhanced export experience now
+> supports 50,000 rows per file. The previous limit of 10,000 rows will
+> remain in effect for legacy accounts until June 30.
+
+**Example output**
+
+> You can now export 50,000 rows per file. Legacy accounts keep the
+> 10,000-row limit until June 30.
+
+## Using a skill in an agent
+
+The copy button copies only `SKILL.md`. If a skill uses scripts, templates
+or reference files, download its entire folder from [skills/](skills/).
+Review the instructions, dependencies and license before using it.
+
+## Sources and versions
+
+Each folder follows the [Agent Skills specification](https://agentskills.io/specification).
+Its `metadata.json` records the local version, original repository and exact
+upstream commit. Git keeps the history of earlier copies.
+
+[Metadata guide](docs/metadata.md) · [JSON Schema](schemas/metadata.schema.json)
