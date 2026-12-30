@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgentSkills.Registry metadata v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "origin",
+    "upstream",
+    "locallyModified",
+    "license",
+    "languages",
+    "categories"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-((0|[1-9][0-9]*)|[0-9]*[A-Za-z-][0-9A-Za-z-]*)(\\.((0|[1-9][0-9]*)|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?(\\+[0-9A-Za-z-]+(\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "origin": {
+      "enum": [
+        "own",
+        "third-party"
+      ]
+    },
+    "upstream": {},
+    "locallyModified": {
+      "type": "boolean"
+    },
+    "license": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "origin": {
+        "const": "own"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "upstream": {
+        "type": "null"
+      },
+      "locallyModified": {
+        "const": false
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "upstream": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repository",
+          "path",
+          "refType",
+          "ref",
+          "version",
+          "commit",
+          "importedAt"
+        ],
+        "properties": {
+          "repository": {
+            "type": "string",
+            "pattern": "^https://[a-zA-Z0-9.-]+(:[0-9]+)?/[^\\s?#\\\\]+$",
+            "format": "uri"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^(\\.|(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))[^/\\\\\\s]+(?:/[^/\\\\\\s]+)*)$"
+          },
+          "refType": {
+            "enum": [
+              "branch",
+              "tag"
+            ]
+          },
+          "ref": {
+            "type": "string",
+            "pattern": "^[^\\s]+$"
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "commit": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "importedAt": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          }
+        }
+      }
+    }
+  }
+}
