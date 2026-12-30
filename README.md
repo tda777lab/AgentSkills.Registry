@@ -1,20 +1,21 @@
 # AgentSkills.Registry
 
-A public catalog of [Agent Skills](https://agentskills.io/specification).
+This repository stores public [Agent Skills](https://agentskills.io/specification)
+and their Git history. Browse [Humanizer](skills/humanizer/) and its
+[original license](skills/humanizer/LICENSE).
 
-Each skill lives in `skills/<skill-id>/`. Its `SKILL.md` starts with YAML
-front matter containing a `name` matching the directory and a `description`
-of what the skill does and when to use it. Optional resources belong in
-`scripts/`, `references/`, or `assets/` inside the skill directory.
+Each `skills/<skill-id>/` directory contains the instructions in `SKILL.md`,
+a `metadata.json` record and any supporting files. The record identifies the
+local version and, for imports, the source repository, path, ref, version and
+exact commit. See the [metadata guide](docs/metadata.md) and
+[JSON Schema](schemas/metadata.schema.json).
 
-To use a skill, review its instructions, scripts and license, then copy
-the entire skill directory into a skills location supported by your agent.
+## Maintenance and planned catalog
 
-## Registry metadata
+All imports, edits and updates go through ChatGPT with GitHub Connector.
+Git preserves earlier versions of each skill in the same directory.
 
-Each skill also carries a [metadata.json](docs/metadata.md) validated by
-[the shared schema](schemas/metadata.schema.json). The two synthetic
-[examples](examples/skills/) are outside the catalog.
-
-Run `python3 tests/validate.py` from this repository after installing the
-[validation dependencies](docs/metadata.md#validation).
+The planned Cloudflare catalog will be read-only. Its four controls will be
+**Copy Skill**, **Open Source**, **Update Available** and **Copy Update Prompt**.
+The update indicator will compare the saved `SKILL.md` with the original at
+the recorded upstream ref. Copying a prompt will leave the repository unchanged.

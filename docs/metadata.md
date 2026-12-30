@@ -33,9 +33,6 @@ Reject unknown fields, including visibility, name and description.
 | importedAt | Calendar date of the current snapshot import in UTC, YYYY-MM-DD. Keep it unchanged for purely local edits. |
 
 The commit identifies the exact snapshot even when a branch moves.
-The [own example](../examples/skills/demo-heading/metadata.json) and
-[third-party example](../examples/skills/demo-list/metadata.json) are
-synthetic. The URL, commit and license values are illustrative.
 
 ## Version history
 
@@ -51,21 +48,3 @@ version by impact. Catalog-only corrections can keep the local version.
 Keep one directory per ID. Inspect history from the repository root with
 `git log -- skills/<skill-id>/` and recover a previous record with
 `git show <commit>:skills/<skill-id>/metadata.json`.
-
-## Validation
-
-Use Python 3.10+ and install dependencies in a virtual environment.
-
-```sh
-python3 -m pip install 'jsonschema[format]>=4.18,<5' 'PyYAML>=6,<7'
-python3 tests/validate.py
-```
-
-The script uses JSON Schema Draft 2020-12 with format checks enabled.
-It validates the schema, exercises positive and negative fixtures, then checks
-each immediate skill directory. Pass multiple skills directories to check ID
-uniqueness across them. Example IDs are excluded from the live catalog.
-
-The script checks required front matter, directory identity and nonempty
-instructions. It does not execute skills, contact upstream, verify license
-rights or compare versions against Git history. Review those separately.
