@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "verification-before-completion",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/obra/superpowers",
+    "path": "skills/verification-before-completion",
+    "refType": "branch",
+    "ref": "main",
+    "version": null,
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "MIT",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "development",
+    "verification"
+  ]
+}

@@ -1,11 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "id": "systematic-debugging",
-  "version": "1.0.0",
-  "origin": "own",
-  "upstream": null,
+  "version": "2.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/obra/superpowers",
+    "path": "skills/systematic-debugging",
+    "refType": "branch",
+    "ref": "main",
+    "version": null,
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "importedAt": "2026-12-30"
+  },
   "locallyModified": false,
-  "license": "NOASSERTION",
+  "license": "MIT",
   "languages": [
     "en"
   ],

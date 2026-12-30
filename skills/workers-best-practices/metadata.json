@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "workers-best-practices",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/cloudflare/skills",
+    "path": "skills/workers-best-practices",
+    "refType": "branch",
+    "ref": "main",
+    "version": null,
+    "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "Apache-2.0",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "cloudflare",
+    "workers"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "reverse-engineer-anything",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/morluto/rea",
+    "path": ".agents/skills/reverse-engineer-anything",
+    "refType": "branch",
+    "ref": "main",
+    "version": "64",
+    "commit": "20282417368b1ec9297cb13665e6d1df2ef101c3",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "MIT",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "reverse-engineering",
+    "requires-rea-mcp-server"
+  ]
+}

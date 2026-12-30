@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "career-profile-builder",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/vignzpie/resume-agent-skills",
+    "path": "career-profile-builder",
+    "refType": "branch",
+    "ref": "main",
+    "version": "0.1.0",
+    "commit": "27878149cd3ffa351c143447296fc722fc335d88",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "MIT",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "career",
+    "resume"
+  ]
+}

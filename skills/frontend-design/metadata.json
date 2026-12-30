@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "frontend-design",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/anthropics/skills",
+    "path": "skills/frontend-design",
+    "refType": "branch",
+    "ref": "main",
+    "version": null,
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "Apache-2.0",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "frontend",
+    "design"
+  ]
+}

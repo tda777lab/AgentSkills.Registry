@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "optimizing-ef-core-queries",
+  "version": "1.0.0",
+  "origin": "third-party",
+  "upstream": {
+    "repository": "https://github.com/dotnet/skills",
+    "path": "plugins/dotnet-data/skills/optimizing-ef-core-queries",
+    "refType": "branch",
+    "ref": "main",
+    "version": null,
+    "commit": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412",
+    "importedAt": "2026-12-30"
+  },
+  "locallyModified": false,
+  "license": "MIT",
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "dotnet",
+    "ef-core",
+    "performance"
+  ]
+}
